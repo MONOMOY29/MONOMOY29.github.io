@@ -32,7 +32,7 @@ window.PORTFOLIO_DATA = {
       type: "Team project · Doomsnight: ML Sprint 2026",
       description: "Real-time prompt injection & jailbreak firewall using hybrid rules, fine-tuned DistilBERT, and an output leak guard (FastAPI + React/Streamlit).",
       stack: ["FastAPI", "Python", "DistilBERT", "React", "Streamlit"],
-      contribution: "My part: FastAPI backend, rule engine, output guard, and GitHub lead.",
+      contribution: "My part: FastAPI backend, rule engine, output guard, and GitHub lead. Built with AI assistance.",
       repo: "https://github.com/MONOMOY29/prompt-firewall",
       live: "",
       note: "Held-out benchmarks: F1 0.713 (deepset) and 0.979 (jackhhao), ~3x faster on CPU than ProtectAI DeBERTa v2 · 20/20 sentence highlight · Automated gate checks"
@@ -130,7 +130,7 @@ window.PORTFOLIO_DATA = {
     }
   ],
   experience: [
-    { role: "Campus Ambassador", organization: "E-Cell, IIT Bombay", period: "June 2026 – Present", detail: "Completed 9 ambassador tasks on the E-Cell Campus Ambassador platform." },
+    { role: "Campus Ambassador", organization: "E-Cell, IIT Bombay", period: "June – September 2026",, detail: "Completed 9 ambassador tasks on the E-Cell Campus Ambassador platform." },
     { role: "Aspire Leaders Program · Cohort 3", organization: "Aspire Institute", period: "July – September 2026", detail: "Completed the 2026 cohort program." },
     { role: "NGO Food Distribution Volunteer", organization: "Kshonikar Asha NGO", period: "December 2025", detail: "Volunteering experience in NGO food distribution." }
   ],

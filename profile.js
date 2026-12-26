@@ -1,12 +1,14 @@
 window.PORTFOLIO_DATA = {
-  lastUpdated: "24 November 2026",
+  lastUpdated: "26 December 2026",
   name: "Monomoy Dikshit",
-  headline: "AI / Machine Learning-oriented CSE undergraduate building practical software prototypes.",
+  headline: "AI / Machine Learning-oriented CSE undergraduate building practical software prototypes. Built with AI assistance.",
   location: "West Bengal, India",
   availability: "Seeking remote or on-site internships from April 2027 · Semester 4",
+  email: "tanushree.kht@gmail.com",
   links: {
     github: "https://github.com/MONOMOY29",
-    linkedin: "https://www.linkedin.com/in/monomoy-dikshit-064391344"
+    linkedin: "https://www.linkedin.com/in/monomoy-dikshit-064391344",
+    email: "tanushree.kht@gmail.com"
   },
   about: "I am a third-semester B.Tech Computer Science & Engineering student at Academy of Technology (MAKAUT), West Bengal. I am interested in AI/ML and building practical software. My projects have been developed with AI assistance; I focus on understanding the system, validating outputs, testing behavior and being clear about my own contribution. I am currently strengthening my foundations in data structures and algorithms using Python and C, Flask, and software testing.",
   education: {
@@ -20,21 +22,20 @@ window.PORTFOLIO_DATA = {
   skills: {
     "Programming foundations": ["Python (basics)", "C (basics)"],
     "Tools & workflow": ["Git", "GitHub"],
-    "Concepts": ["REST APIs"],
     "Used in AI-assisted projects": ["Flask", "FastAPI", "Streamlit", "Gemini API", "Node.js / Express", "React / TypeScript"],
     "Currently learning": ["Data Structures & Algorithms (Python and C)", "Flask", "Writing tests"]
   },
   projects: [
     {
-      name: "Chunav Mitra",
-      repoName: "election-edu-assistant",
-      type: "Solo · PromptWars Challenge 2",
-      description: "An election-education assistant explaining Indian elections through AI chat, a timeline, a quiz and a glossary.",
-      stack: ["Flask", "Gemini API"],
-      contribution: "Solo project. Built with AI assistance.",
-      repo: "https://github.com/MONOMOY29/election-edu-assistant",
+      name: "Prompt Firewall",
+      repoName: "prompt-firewall",
+      type: "Team project · Doomsnight: ML Sprint 2026",
+      description: "Real-time prompt injection & jailbreak firewall using hybrid rules, fine-tuned DistilBERT, and an output leak guard (FastAPI + React/Streamlit).",
+      stack: ["FastAPI", "Python", "DistilBERT", "React", "Streamlit"],
+      contribution: "My part: FastAPI backend, rule engine, output guard, and GitHub lead.",
+      repo: "https://github.com/MONOMOY29/prompt-firewall",
       live: "",
-      note: "Hosted on Render's free tier. Live URL to be added after confirmation."
+      note: "Held-out benchmarks: F1 0.713 (deepset) and 0.979 (jackhhao), ~3x faster on CPU than ProtectAI DeBERTa v2 · 20/20 sentence highlight · Automated gate checks"
     },
     {
       name: "Celebration & Event Planner",
@@ -48,6 +49,17 @@ window.PORTFOLIO_DATA = {
       note: "31 automated tests · GitHub Actions CI passing · MIT license"
     },
     {
+      name: "Chunav Mitra",
+      repoName: "election-edu-assistant",
+      type: "Solo · PromptWars Challenge 2",
+      description: "An election-education assistant explaining Indian elections through AI chat, a timeline, a quiz and a glossary.",
+      stack: ["Flask", "Gemini API"],
+      contribution: "Solo project. Built with AI assistance.",
+      repo: "https://github.com/MONOMOY29/election-edu-assistant",
+      live: "https://election-edu-assistant.onrender.com",
+      note: "Hosted on Render's free tier; first load may be slow."
+    },
+    {
       name: "Volunteer AI Coordinator",
       repoName: "volunteer-ai-coordinator",
       type: "Team HQ DOPAMINE · Solution Challenge 2026",
@@ -59,6 +71,17 @@ window.PORTFOLIO_DATA = {
       note: "Free hosting; first load may be slow. Gemini free-tier rate limits mean the fallback may often handle requests."
     },
     {
+      name: "CareLoop",
+      repoName: "careloop",
+      type: "Team project · SYNAPSE 1.0",
+      description: "A healthcare care-plan coordination project developed for problem statement PS-14 by a four-member team.",
+      stack: [],
+      contribution: "My part: integration and presentation. Built with AI assistance. This is a team-owned repository, not an individual project.",
+      repo: "https://github.com/sanchayansaha2025-tech/careloop",
+      live: "",
+      note: "Team-owned repository (owner: team leader). Linked here as a team project, not as an individual one."
+    },
+    {
       name: "LegalEase AI",
       repoName: "legal-ease-ai",
       type: "Solo project",
@@ -68,20 +91,10 @@ window.PORTFOLIO_DATA = {
       repo: "https://github.com/MONOMOY29/legal-ease-ai",
       live: "",
       note: "MIT license · No live demo"
-    },
-    {
-      name: "CareLoop",
-      repoName: "careloop",
-      type: "Team project · SYNAPSE 1.0",
-      description: "A healthcare care-plan coordination project developed for problem statement PS-14 by a four-member team.",
-      stack: [],
-      contribution: "My part: integration and presentation. Built with AI assistance. This is a team-owned repository, not an individual project.",
-      repo: "",
-      live: "",
-      note: "Team repository link will be added when supplied."
     }
   ],
   otherRepos: [
+    { name: "airwise-india", description: "Urban air-quality assistant for Indian cities: fetches live AQI data and uses Gemini to turn it, with a household profile, into a personalised plan, with rule-based fallback advice if Gemini fails. Solo project. Built for PromptWars Challenge 6 with AI assistance.", stack: "Streamlit · Gemini API · Open-Meteo · pytest", repo: "https://github.com/MONOMOY29/airwise-india", note: "Uses modelled air-quality data (not official station readings). Impact figures are estimates; not medical advice." },
     { name: "venueflow", description: "Stadium exit-guidance demo using simulated data.", stack: "Node.js / Express · Gemini · 18 Jest tests · about 84% coverage", repo: "https://github.com/MONOMOY29/venueflow" },
     { name: "carbon-footprint-platform", description: "Carbon-footprint calculator built for PromptWars Challenge 3.", stack: "React · TypeScript · Vite", repo: "https://github.com/MONOMOY29/carbon-footprint-platform", note: "Not featured as a project until its emission factors are sourced." },
     { name: "pyq-pattern-analyzer", description: "HACKHAZARDS '26 submission page; the application itself is built on Base44.", stack: "Base44", repo: "https://github.com/MONOMOY29/pyq-pattern-analyzer" }
@@ -98,7 +111,7 @@ window.PORTFOLIO_DATA = {
       name: "PromptWars: Virtual",
       organizer: "Hack2Skill × Google for Developers community",
       result: "Top 400 · Challenge 1",
-      detail: "Completed Challenges 2 and 3 (Appreciation tier); Challenge 5 submitted with result pending; Challenge 4 missed.",
+      detail: "Completed Challenges 2, 3, 5, and 6 (Participation/Appreciation tier).",
       proof: "https://certificate.hack2skill.com/verify/2026H2S04PWVCHL1-AT00208"
     },
     {
@@ -136,7 +149,7 @@ window.PORTFOLIO_DATA = {
   inProgress: [
     "Building a DSA practice repository with solutions in Python and C; the 100-LeetCode-problem target is ongoing, not a completed result.",
     "Registered for Open Source Connect India 2026; no merged contribution claimed yet.",
-    "PromptWars Challenge 5 result and Smart India Hackathon national result are pending.",
+    "Smart India Hackathon national result is pending.",
     "Working toward being able to explain every project independently of AI assistance.",
     "Next-semester goals: add CI to a second project and deploy an ML project."
   ]

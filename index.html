@@ -34,10 +34,41 @@
       </nav>
 
       <div class="nav-actions">
-        <button class="icon-btn" id="themeToggle" aria-label="Toggle Light/Dark Theme" title="Switch Theme">
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-        </button>
+        <!-- Creative 3-Preset Style Dropdown -->
+        <div class="theme-dropdown" id="themeDropdown">
+          <button class="theme-trigger" id="themeTrigger" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="Select visual theme">
+            <span class="theme-swatch swatch-dark" id="activeThemeSwatch" aria-hidden="true"></span>
+            <span class="theme-label" id="activeThemeLabel">Obsidian</span>
+            <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="theme-menu" id="themeMenu" role="listbox" aria-label="Visual themes">
+            <button class="theme-option active" type="button" role="option" data-theme-value="dark" aria-selected="true">
+              <span class="theme-swatch swatch-dark" aria-hidden="true"></span>
+              <span class="option-copy">
+                <strong>Obsidian</strong>
+                <small>Executive dark · default</small>
+              </span>
+              <span class="option-check" aria-hidden="true">✓</span>
+            </button>
+            <button class="theme-option" type="button" role="option" data-theme-value="light" aria-selected="false">
+              <span class="theme-swatch swatch-light" aria-hidden="true"></span>
+              <span class="option-copy">
+                <strong>Executive Light</strong>
+                <small>Crisp editorial white</small>
+              </span>
+              <span class="option-check" aria-hidden="true">✓</span>
+            </button>
+            <button class="theme-option" type="button" role="option" data-theme-value="vibrant" aria-selected="false">
+              <span class="theme-swatch swatch-vibrant" aria-hidden="true"></span>
+              <span class="option-copy">
+                <strong>Vibrant Studio</strong>
+                <small>Aurora glow &amp; color</small>
+              </span>
+              <span class="option-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </div>
+
         <a href="resume.pdf" target="_blank" rel="noopener" class="btn btn-sm btn-primary nav-resume" id="navResume">Resume PDF</a>
         <button class="icon-btn mobile-toggle" id="mobileToggle" aria-label="Toggle Menu" aria-expanded="false">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
@@ -52,6 +83,12 @@
 
     <!-- Hero Section -->
     <section class="hero">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="ambient-orb orb-1"></div>
+        <div class="ambient-orb orb-2"></div>
+        <div class="ambient-grid"></div>
+      </div>
+
       <div class="container hero-grid">
         <div class="hero-copy reveal">
           <div class="status-pill" id="heroAvailability"></div>
@@ -67,7 +104,7 @@
           </div>
         </div>
 
-        <aside class="hero-card reveal" style="--delay: 80ms;">
+        <aside class="hero-card spotlight-card reveal" style="--delay: 90ms;">
           <div class="portrait-wrap">
             <img id="heroAvatar" src="avatar.jpg" alt="Monomoy Dikshit" class="portrait-img" />
             <div id="avatarFallback" class="portrait-fallback" hidden>MD</div>
@@ -90,7 +127,7 @@
         </div>
         <div class="about-layout">
           <div class="about-text reveal" id="aboutText"></div>
-          <div class="principles-grid reveal" id="principlesGrid" style="--delay: 80ms;"></div>
+          <div class="principles-grid reveal" id="principlesGrid" style="--delay: 90ms;"></div>
         </div>
       </div>
     </section>
@@ -105,6 +142,7 @@
             <p class="section-desc">All projects below note AI-assisted development clearly, with my specific contribution separated from team work.</p>
           </div>
           <div class="filter-bar" id="projectFilters" role="tablist" aria-label="Filter projects">
+            <span class="filter-indicator" id="filterIndicator" aria-hidden="true"></span>
             <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
             <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI / ML</button>
             <button class="filter-btn" data-filter="backend" role="tab" aria-selected="false">Backend</button>
@@ -163,7 +201,7 @@
             <h3 class="sub-heading">Experience &amp; Leadership</h3>
             <div class="stack-list" id="experienceList"></div>
           </div>
-          <div class="reveal" style="--delay: 80ms;">
+          <div class="reveal" style="--delay: 90ms;">
             <h3 class="sub-heading">Education</h3>
             <div class="stack-list" id="educationList"></div>
           </div>
@@ -185,7 +223,7 @@
     <!-- 07 / Contact -->
     <section class="section section-alt" id="contact">
       <div class="container">
-        <div class="contact-card reveal">
+        <div class="contact-card spotlight-card reveal">
           <div>
             <span class="section-num">07 / CONNECT</span>
             <h2>Let's talk about internships, roles, or building together.</h2>

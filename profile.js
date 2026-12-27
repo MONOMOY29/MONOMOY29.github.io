@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  lastUpdated: "26 December 2026",
+  lastUpdated: "27 December 2026",
   name: "Monomoy Dikshit",
   headline: "AI / Machine Learning-oriented CSE undergraduate building practical software prototypes. Built with AI assistance.",
   location: "West Bengal, India",
@@ -94,6 +94,7 @@ window.PORTFOLIO_DATA = {
     }
   ],
   otherRepos: [
+    { name: "global-pulse", description: "Interactive timezone-synchronized NYE 2027 web app featuring chronological city tabs (UTC+13 to UTC-5), hover-reactive city vibes, live Open-Meteo weather overlays, continuous pre-live highlight reels, and persistent Tone.js mood audio. Solo project. Built with AI assistance.", stack: "React · Vite · Tailwind CSS · Framer Motion · Tone.js", repo: "https://github.com/MONOMOY29/global-pulse", note: "Live app: https://global-pulse-theta.vercel.app" },
     { name: "airwise-india", description: "Urban air-quality assistant for Indian cities: fetches live AQI data and uses Gemini to turn it, with a household profile, into a personalised plan, with rule-based fallback advice if Gemini fails. Solo project. Built for PromptWars Challenge 6 with AI assistance.", stack: "Streamlit · Gemini API · Open-Meteo · pytest", repo: "https://github.com/MONOMOY29/airwise-india", note: "Uses modelled air-quality data (not official station readings). Impact figures are estimates; not medical advice." },
     { name: "venueflow", description: "Stadium exit-guidance demo using simulated data.", stack: "Node.js / Express · Gemini · 18 Jest tests · about 84% coverage", repo: "https://github.com/MONOMOY29/venueflow" },
     { name: "carbon-footprint-platform", description: "Carbon-footprint calculator built for PromptWars Challenge 3.", stack: "React · TypeScript · Vite", repo: "https://github.com/MONOMOY29/carbon-footprint-platform", note: "Not featured as a project until its emission factors are sourced." },

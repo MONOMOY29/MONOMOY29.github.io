@@ -227,7 +227,32 @@ window.PORTFOLIO_DATA = {
       result: "Participated · General Software Development Track",
       detail: "Submitted a project in the General Software Development track (Certificate ID: T8VLR7tG1Uwy).",
       proof: ""
-    }
+    },
+    {
+  name: "Smart India Hackathon 2026 — Internal Round",
+  period: "2026",
+  organizer: "Academy of Technology (CSE Department)",
+  result: "Participated · Portal Update Pending",
+  detail: "Participated in the internal round; submitted on the official portal with no official selection announcement yet.",
+  proof: ""
+},
+{
+  name: "Paradigm Shift 2026",
+  period: "2026",
+  organizer: "SRISTI × IEEE SB JGEC",
+  result: "Participation",
+  detail: "Certificate of Participation in the flagship hackathon of SRISTI in association with IEEE SB JGEC.",
+  proof: ""
+},
+{
+  name: "Hack<N>Pitch — E-Summit'26",
+  period: "2026",
+  organizer: "Jadavpur University, Kolkata",
+  result: "Participation",
+  detail: "Participated as Team Gita Yoddhas (Academy of Technology, Hooghly).",
+  proof: ""
+}
+    
   ],
   experience: [
     {

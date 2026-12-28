@@ -1,5 +1,5 @@
 window.PORTFOLIO_DATA = {
-  lastUpdated: "27 December 2026",
+  lastUpdated: "28 December 2026",
   name: "Monomoy Dikshit",
   brand: "MONOMOY.DEV",
   avatar: "avatar.jpg",
@@ -241,12 +241,6 @@ window.PORTFOLIO_DATA = {
       organization: "Aspire Institute",
       period: "Jul 2026 – Sep 2026",
       detail: "Completed live masterclasses and self-paced global leadership curriculum alongside an international student cohort."
-    },
-    {
-      role: "NGO Food Distribution Volunteer",
-      organization: "Kshonikar Asha NGO",
-      period: "Dec 2025",
-      detail: "Supported community food distribution drives."
     }
   ],
   education: [
@@ -273,11 +267,7 @@ window.PORTFOLIO_DATA = {
     { name: "Aspire Leaders Program · Cohort 3", detail: "Completion Certificate · Aspire Institute · Sep 2026" },
     { name: "Solution Challenge 2026: Build with AI", detail: "Participation · ID: 2026H2S07SCBWAI-PS07790" },
     { name: "HACKHAZARDS '26", detail: "Participation · ID: T8VLR7tG1Uwy" },
-    { name: "Winter of Code Social 2025", detail: "Open-Source Contributor" },
-    { name: "Apertre 3.0", detail: "Active Contributor · Resourcio Community" },
-    { name: "Build with AI Agent Builder Camp", detail: "GfG × Google for Developers" },
-    { name: "Foundations of C Programming", detail: "30 hours · ExcelR" },
-    { name: "Devwrap 2.0", detail: "Coding Participation" }
+    { name: "Build with AI Agent Builder Camp", detail: "GfG × Google for Developers" }
   ],
   inProgress: [
     "Building a structured DSA practice repository in Python and C (ongoing milestone, not claimed as complete).",
